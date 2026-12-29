@@ -1,6 +1,8 @@
 # Lineup Lab | NBA Analytics
 
-Build a five-player roster from 18,387 historical NBA player-team seasons. Compare eras, fit a game outcome model and simulate a schedule in a modern browser.
+Pick five players from 18,387 NBA player-team seasons. Lock in your favorites, fill the remaining spots within budget and simulate 82 games. You can also compare players from different eras or inspect the matchup model.
+
+![Preview of Lineup Lab · Basketball analytics](preview.png)
 
 **[Open the source](https://github.com/endfr1/lineup-lab)** · Download the repository, extract it and open `index.html` in a recent Chrome, Firefox or Edge browser with DecompressionStream support. No account, API key, server or network connection is required after download.
 

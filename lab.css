@@ -155,3 +155,14 @@ select{max-width:100%}
   .line span{font-size:11px}
   .games{grid-template-columns:repeat(5,1fr)}
 }
+
+body{min-height:100vh;min-height:100svh}
+code,pre,kbd,td,.meta,.metrics,.label,.stats,small{font-variant-numeric:tabular-nums slashed-zero}
+button:not(.suite):not(.player){white-space:nowrap}
+blockquote{hanging-punctuation:first}
+main{min-height:75svh}
+#nav button:focus-visible{outline-color:#ffb797;outline-offset:-3px}
+.metrics article>span{font-size:12px}
+#choices{scroll-padding-block:6px}
+#choices button:focus-visible{outline-offset:-3px}
+@media(pointer:coarse){.line button,td button,#close{min-height:42px}}
